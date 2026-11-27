@@ -1,0 +1,22 @@
+@import url('https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700&family=Inter:wght@400;500&display=swap');
+html, body, [class*="css"] { font-family: 'Inter', sans-serif; }
+h1, h2, h3, .brand { font-family: 'Sora', sans-serif !important; letter-spacing: -0.02em; }
+.stApp { background: radial-gradient(circle at 10% 0%, #1b2450 0%, #0b1020 45%, #12141c 100%); color: #e6eaf5; }
+[data-testid="stSidebar"] { background: rgba(14,18,36,.85); backdrop-filter: blur(16px); border-right: 1px solid rgba(255,255,255,.07); }
+.brand { font-size: 1.35rem; font-weight: 700; background: linear-gradient(90deg,#38bdf8,#8b5cf6,#22d3ee); -webkit-background-clip: text; color: transparent; padding: 6px 0 14px; }
+[data-testid="stSidebar"] div[role="radiogroup"] label { background: rgba(255,255,255,.04); border: 1px solid rgba(255,255,255,.06); border-radius: 12px; padding: 10px 14px; margin-bottom: 6px; transition: all .25s; width: 100%; }
+[data-testid="stSidebar"] div[role="radiogroup"] label:hover { background: rgba(99,102,241,.22); transform: translateX(4px); border-color: #6366f1; }
+[data-testid="stSidebar"] div[role="radiogroup"] label > div:first-child { display: none; }
+.card { background: rgba(255,255,255,.05); border: 1px solid rgba(255,255,255,.09); border-radius: 18px; padding: 18px 20px; backdrop-filter: blur(14px); box-shadow: 0 8px 32px rgba(0,0,0,.35); transition: transform .25s, box-shadow .25s, border-color .25s; margin-bottom: 14px; }
+.card:hover { transform: translateY(-4px); border-color: #6366f1; box-shadow: 0 12px 40px rgba(99,102,241,.35); }
+.card .lbl { color: #94a3c4; font-size: .78rem; text-transform: uppercase; letter-spacing: .08em; }
+.card .val { font-family: 'Sora'; font-size: 1.7rem; font-weight: 700; margin-top: 4px; background: linear-gradient(90deg,#38bdf8,#a78bfa); -webkit-background-clip: text; color: transparent; }
+.card.good { border-left: 4px solid #22c55e; } .card.warn { border-left: 4px solid #f59e0b; }
+.badge { display:inline-block; padding: 3px 12px; border-radius: 99px; font-size: .78rem; font-weight: 600; }
+.badge.ok { background: rgba(34,197,94,.18); color: #4ade80; } .badge.warn { background: rgba(245,158,11,.18); color: #fbbf24; }
+.act { padding: 8px 0; border-bottom: 1px solid rgba(255,255,255,.06); font-size: .9rem; color: #b7c0dc; }
+.stButton > button, .stDownloadButton > button { background: linear-gradient(90deg,#2563eb,#7c3aed); color: #fff; border: 0; border-radius: 12px; padding: 8px 20px; font-weight: 600; transition: all .25s; }
+.stButton > button:hover, .stDownloadButton > button:hover { transform: translateY(-2px) scale(1.02); box-shadow: 0 6px 22px rgba(124,58,237,.5); color:#fff; }
+.stProgress > div > div > div > div { background: linear-gradient(90deg,#22d3ee,#8b5cf6); }
+[data-testid="stDataFrame"] { border-radius: 14px; overflow: hidden; }
+#MainMenu, footer { visibility: hidden; }
